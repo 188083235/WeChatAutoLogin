@@ -1,0 +1,28 @@
+{
+  "wechat_path": "",
+  "wechat_path_candidates": [
+    "D:\\Program Files (x86)\\Tencent\\WeChat\\Weixin\\Weixin.exe", 
+    "%ProgramFiles%\\Tencent\\WeChat\\WeChat.exe",
+    "%ProgramFiles(x86)%\\Tencent\\WeChat\\WeChat.exe",
+    "%LOCALAPPDATA%\\Tencent\\WeChat\\WeChat.exe"
+  ],
+  "window_title_keywords": ["微信", "WeChat"],
+  "enter_button_texts": ["进入微信", "Enter WeChat", "Log In"],
+  "scan_text_keywords": ["扫码登录", "扫描二维码", "请使用微信扫描二维码", "Scan QR Code"],
+  "startup_timeout_seconds": 60,
+  "poll_interval_seconds": 0.5,
+  "window_settle_seconds": 3.0,
+  "click_enter_when_found": true,
+  "exit_after_enter_seconds": 1.5,
+  "overlay": {
+    "enabled": true,
+    "width": 360,
+    "height": 38,
+    "gap": 8,
+    "opacity": 0.78,
+    "background": "#101820",
+    "foreground": "#ffffff",
+    "font_family": "Microsoft YaHei UI",
+    "font_size": 11
+  }
+}
